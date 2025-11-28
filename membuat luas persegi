@@ -1,0 +1,7 @@
+#Nama : Muh alwi
+#NIM : D0425007
+#Tugas membuat luas persegi 
+
+sisi = float(input("Masukkan panjang sisi: "))
+luas = sisi * sisi
+print("Luas persegi adalah:", luas)
